@@ -1,0 +1,23 @@
+﻿<ContentPage x:Class="MauiBorderThemeBinding.MainPage">
+
+    <VerticalStackLayout>
+
+        <Label Text="These controls use AppTheme with fixed colours:" Margin="10,50,10,10" />
+
+        <Border Style="{StaticResource Border.BoxedSection1}" Margin="10,10,10,10" Padding="10,10,10,10">
+            <Label Style="{StaticResource Label.BoxedSection1}" Text="Label colour is correct; Border colour is incorrect" />
+        </Border>
+
+        <Label Text="These controls use AppTheme with static resource colours:" Margin="10,10,10,10" />
+
+        <Border Style="{StaticResource Border.BoxedSection2}" Margin="10,10,10,10" Padding="10,10,10,10">
+            <Label Style="{StaticResource Label.BoxedSection2}" Text="Label colour is correct; Border colour is correct" />
+        </Border>
+
+        <Label Text="Toggling the theme redisplays both labels correctly, but not both borders" Margin="10,40,10,10" />
+        <Button Text="Toggle Theme" Clicked="ThemeButton_Clicked"  Margin="10,10,10,0" />
+
+
+    </VerticalStackLayout>
+
+</ContentPage>
